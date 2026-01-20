@@ -113,7 +113,7 @@ Modern organizations face increasing security and availability challenges that d
 - IPS blocking malicious files and logging events
 - Application Control restricting non-business applications
 - Firewall policy enable/disable to control internet access securely
-- FortiClient VPN access from Windows 11 VM
+- FortiClient VPN access from Remote Clients
 - HA failover with continuous ping and internet connectivity
 - AD user authentication and de-authentication validation
 - Firewall user visibility verification
