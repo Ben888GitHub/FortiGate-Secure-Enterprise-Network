@@ -51,7 +51,7 @@ Modern organizations face increasing security and availability challenges that d
 ### Architecture Components
 - FortiGate Firewall (Primary & Secondary – HA)
 - Active Directory (LDAP Authentication)
-- Internal LAN (Windows 11 VM)
+- Internal LAN (Ubuntu Client VM)
 - Remote Users via FortiClient VPN
 - Security Profiles applied at firewall policy level
 
