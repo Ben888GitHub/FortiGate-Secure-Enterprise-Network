@@ -155,7 +155,7 @@ This lab showcases a **realistic, enterprise-grade security architecture** that 
 ---
 
 ## 👤 Author
-**Shinobi Coder**  
+**Benedict Ryan**  
 Security & Network Engineering Lab  
 
 
