@@ -56,7 +56,8 @@ Modern organizations face increasing security and availability challenges that d
 - Security Profiles applied at firewall policy level
 
 
-# Security Tolopogy Here
+# Security Topology Here
+![FortiGate_Lab_Setup](https://github.com/user-attachments/assets/074ff225-1457-42f4-828a-3240815f795f)
 
 
 ---
