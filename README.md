@@ -110,13 +110,34 @@ Modern organizations face increasing security and availability challenges that d
 ## 🧪 Simulation & Validation (Before vs After)
 
 ### Test Scenarios
-- IPS blocking malicious files and logging events
-- Application Control restricting non-business applications
-- Firewall policy enable/disable to control internet access securely
-- FortiClient VPN access from Remote Clients
-- HA failover with continuous ping and internet connectivity
-- AD user authentication and de-authentication validation
-- Firewall user visibility verification
+  <details>
+    <summary>IPS blocking malicious files and logging events</summary>
+    ss
+  </details>
+  <details>
+    <summary>Application Control restricting non-business applications</summary>
+    ss
+  </details>
+  <details>
+    <summary>Firewall policy enable/disable to control internet access securely</summary>
+    ss
+  </details>
+  <details>
+    <summary>FortiClient VPN access from Remote Clients</summary>
+    ss
+  </details>
+  <details>
+    <summary>HA failover with continuous ping and internet connectivity</summary>
+    ss
+  </details>
+  <details>
+    <summary>AD user authentication and de-authentication validation</summary>
+    ss
+  </details>
+  <details>
+    <summary>Firewall user visibility verification</summary>
+    ss
+  </details>
 
 **Result:**  
 All security controls successfully mitigated identified business risks without disrupting legitimate business operations.
