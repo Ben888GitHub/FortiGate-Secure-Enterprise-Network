@@ -8,7 +8,6 @@
 
 <img src="./image2.png" width="500"/>
 
-<img src="./image3.png" width="500"/>
 
 ### Try download malicious file from a website with http, using Terminal Curl (It gets Blocked)
 
