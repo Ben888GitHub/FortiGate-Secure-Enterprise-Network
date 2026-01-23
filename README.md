@@ -110,34 +110,12 @@ Modern organizations face increasing security and availability challenges that d
 ## 🧪 Simulation & Validation (Before vs After)
 
 ### Test Scenarios
-  <details>
-    <summary>IPS blocking malicious files and logging events</summary>
-    ss
-  </details>
-  <details>
-    <summary>Application Control restricting non-business applications</summary>
-    ss
-  </details>
-  <details>
-    <summary>Firewall policy enable/disable to control internet access securely</summary>
-    ss
-  </details>
-  <details>
-    <summary>FortiClient VPN access from Remote Clients</summary>
-    ss
-  </details>
-  <details>
-    <summary>HA failover with continuous ping and internet connectivity</summary>
-    ss
-  </details>
-  <details>
-    <summary>AD user authentication and de-authentication validation</summary>
-    ss
-  </details>
-  <details>
-    <summary>Firewall user visibility verification</summary>
-    ss
-  </details>
+- [IPS blocking malicious files and logging events](https://github.com/Ben888GitHub/FortiGate-Secure-Enterprise-Network/blob/main/screenshots/IPS/ips.md)
+- [Firewall policy enable/disable to control internet access securely](https://github.com/Ben888GitHub/FortiGate-Secure-Enterprise-Network/blob/main/screenshots/Firewall_Setup/fw-setup.md)
+- [Application Control restricting non-business applications](https://github.com/Ben888GitHub/FortiGate-Secure-Enterprise-Network/blob/main/screenshots/Application_Control/app_control.md)
+- [FortiClient VPN access from Remote Clients](https://github.com/Ben888GitHub/FortiGate-Secure-Enterprise-Network/blob/main/screenshots/FortiClient_VPN/FortiClient_VPN.md)
+- [HA failover with continuous ping and internet connectivity](https://github.com/Ben888GitHub/FortiGate-Secure-Enterprise-Network/blob/main/screenshots/High_Availability/ha.md)
+- [AD user authentication and de-authentication validation](https://github.com/Ben888GitHub/FortiGate-Secure-Enterprise-Network/blob/main/screenshots/LDAP_AUTH/ldap_ad.md)
 
 **Result:**  
 All security controls successfully mitigated identified business risks without disrupting legitimate business operations.
