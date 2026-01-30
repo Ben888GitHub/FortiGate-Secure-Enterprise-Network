@@ -21,11 +21,12 @@ The lab focuses on mitigating real-world business risks such as cyber threats, u
 Modern organizations face increasing security and availability challenges that directly impact revenue, productivity, and trust.
 
 ### Key Business Risks
-- Malware and intrusion threats
+- Malware, web access and intrusion threats
 - Unauthorized access to corporate resources
 - Productivity loss due to non-business applications
 - Insecure remote access
 - Network downtime from single points of failure
+- Lateral internal movement
 - Administrative misconfiguration risks
 
 ---
@@ -34,8 +35,9 @@ Modern organizations face increasing security and availability challenges that d
 
 | Business Risk | Security Control Implemented | Business Impact |
 |--------------|------------------------------|----------------|
-| Malware & intrusion attacks | Intrusion Prevention System (IPS) | Reduced breach risk and improved uptime |
-| Productivity loss | Application Control Profile | Increased employee focus and efficiency |
+| Malware & intrusion attacks | Web Filter, Application control & Intrusion Prevention System (IPS) | Reduced breach risk and improved uptime |
+| Malicious client infection | Web Filter | Reduce infection risk and internal distribution of malicious payloads | 
+| Productivity loss | Web Filter & Application Control Profile | Increased employee focus and efficiency |
 | Unauthorized access | AD LDAP Authentication | Strong identity governance |
 | Insecure remote access | FortiClient VPN | Secure remote workforce enablement |
 | Firewall failure | High Availability (Active/Passive) | Business continuity and reduced downtime |
@@ -50,6 +52,8 @@ Modern organizations face increasing security and availability challenges that d
 
 ### Architecture Components
 - FortiGate Firewall (Primary & Secondary – HA)
+- Redundant core switching via MCLAG
+- VLAN Gateways on firewall
 - Active Directory (LDAP Authentication)
 - Internal LAN (Ubuntu Client VM)
 - Remote Users via FortiClient VPN
@@ -64,12 +68,40 @@ Modern organizations face increasing security and availability challenges that d
 
 ## 🔐 Security Controls Implemented
 
-### 1. Firewall Security Profiles
+### 1a. Firewall Security Profiles - Security
 - Intrusion Prevention System (IPS)
+    - protect_client profile for all internal to internet policies
 - Application Control
+    - proxy
+    - p2p
+    - remote access
+- Web filtering
+    - proxy avoidance
+    - crypto mining
+    - potentially unwanted program
+    - Security Risk category
 - Logging and monitoring
 
 **Business Value:** Prevents malicious traffic before impacting operations
+
+### 1b. Firewall Security Profiles - Efficiency
+- Intrusion Prevention System (IPS)
+    - protect_client profile for all internal to internet policies
+- Application Control
+    - game
+    - social media
+    - genai
+- Web filtering
+    - extremist groups
+    - terrorism
+    - meaningless content
+    - advertising
+    - social networking
+- Logging and monitoring
+
+**Business Value:** Prevents misuse of network resources, creates efficiencies
+
+Adjust security controls for the specific use case and risk profile.
 
 ---
 
@@ -83,9 +115,9 @@ Modern organizations face increasing security and availability challenges that d
 ---
 
 ### 3. Secure Remote Access
-- FortiClient VPN
-- Encrypted VPN tunnels
-- LDAP-based user authentication
+- FortiClient VPN - IPSec
+- Encrypted site-to-site VPN tunnels
+- LDAP- or SAML-based user authentication
 
 **Business Value:** Secure hybrid and remote workforce support
 
@@ -93,6 +125,10 @@ Modern organizations face increasing security and availability challenges that d
 
 ### 4. High Availability (HA)
 - Active/Passive FortiGate configuration
+- MCLAG core switching with redundant firewall connectivity
+- Subnet/VLAN gateways on firewall
+    - ensure sufficient performance for segment to segment traffic while applying security controls
+    - control lateral access
 - Automatic failover
 
 **Business Value:** Ensures continuous internet access and uptime
@@ -102,6 +138,7 @@ Modern organizations face increasing security and availability challenges that d
 ### 5. Administrative Security
 - Two FortiGate administrators
 - Role-based access separation
+    - use administrative profiles for access & management separation
 
 **Business Value:** Reduced operational risk and improved accountability
 
